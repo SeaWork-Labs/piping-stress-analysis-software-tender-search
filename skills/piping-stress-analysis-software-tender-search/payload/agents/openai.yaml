@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "管道应力分析软件采购招投标商机"
+display_name_en: "Piping Stress Analysis Software Tender Search"
+short_description: "搜索管道应力分析软件采购招中标并标注证据"
+description: "搜索管道应力分析软件采购公告，区分工程分析服务并保留依据。"
+default_prompt: "使用 $piping-stress-analysis-software-tender-search 搜索管道应力分析软件采购招投标商机，默认合并招标和中标首页并保留原文依据。"
+examples_zh:
+  - "查全国近30天管道应力分析软件采购的招标和中标公告，先展示第一页。"
+  - "查广东近30天管道应力分析软件采购公告，标明匹配依据。"
+  - "核验我提供的公告，区分管道应力分析软件采购和管道工程分析服务。"
+examples_en:
+  - "Find nationwide piping stress analysis software tenders and awards from the last 30 days, starting with page one."
+  - "Find Guangdong piping stress analysis software procurement notices from the last 30 days, with matching evidence."
+  - "Review my notice and distinguish piping stress analysis software procurement from engineering analysis services."
+interface:
+  display_name: "管道应力分析软件采购招投标商机"
+  short_description: "搜索管道应力分析软件采购招中标并标注证据"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $piping-stress-analysis-software-tender-search 搜索管道应力分析软件采购招投标商机，默认合并招标和中标首页并保留原文依据。"
